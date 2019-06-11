@@ -38,8 +38,8 @@ The structure of the program:
 ```
 setup.m
     | startSim.m
-    | processPoisson.m
-        | plotPdf.m
+    | calErlangsFormula.m
+backup.m
 ./images
 ```
 
@@ -52,7 +52,6 @@ nServer = 10;
 nCustomer = 10000;
 lambda = 8;
 mu = 1;
-seed = 1;
 ```
 
 
