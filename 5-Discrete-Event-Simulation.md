@@ -33,6 +33,16 @@ poisson process: sum of independently exponential distributed intervals.
 - Record the fraction of blocked customers `b`, which is the probability that a customer gets blocked (can't obtain service), and a confidence interval for this fraction.
 - The program should take the offered traffic `offeredTraffic = lambda / mu` and `nServer` as input parameters `theta`.
 
+The structure of the program:
+
+```
+setup.m
+    | startSim.m
+    | processPoisson.m
+        | plotPdf.m
+./images
+```
+
 ### Prototype 1
 
 mean service time = 8 time units, mean time between customers = 1 time unit (corresponding to an offered traffic of 8 erlang), 10 x 10.000 customers.
