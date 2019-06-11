@@ -50,7 +50,7 @@ mean service time = 8 time units, mean time between customers = 1 time unit (cor
 ```matlab
 nServer = 10;
 nCustomer = 10000;
-lambda = 1 / 8;
+lambda = 8;
 mu = 1;
 seed = 1;
 ```
