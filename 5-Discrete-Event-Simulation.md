@@ -27,7 +27,9 @@ poisson process: sum of independently exponential distributed intervals.
 ---
 ## Exercise 4.1: Blocking System with Poisson Process
 
-- Write a discrete event simulation program for a blocking system, i.e. a system with `nServer` service units (servers) and no waiting room.
+Write a discrete event simulation program for a blocking system:
+
+- a system with `nServer` service units (servers) and no waiting room.
 - The arrival process is modeled as a Poisson process. `mu`
 - Choose first the service time distribution as exponential. `lambda`
 - Record the fraction of blocked customers `b`, which is the probability that a customer gets blocked (can't obtain service), and a confidence interval for this fraction.
