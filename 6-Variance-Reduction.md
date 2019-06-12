@@ -5,7 +5,7 @@
 
 ## Calculate Integral using Variance-Reduction Techniques
 
-```
+```matlab
 nSample = 10000;
 ```
 
@@ -19,14 +19,15 @@ nSample = 10000;
 
 ## Use Control Variates in Exercise 4
 
-```
+```matlab
 nServer = 10;
-nCustomer = 100000;
-numSim = 10;
+nCustomer = 10000;
+numSim = 100;
+clockSimZero = 0;
 ```
 
 |           Method           |   Mean   | Variance | Lower Bound | Upper Bound | Elapsed Time |
 |:--------------------------:|:--------:|:--------:|:-----------:|:-----------:|:------------:|
-|          exp/exp           | 0.119370 | 0.000025 |  0.119372   |  0.119376   |   2.040494   |
+|          exp/exp           | 0.121129 | 0.000044 |  0.121129   |  0.121129   | 22.845484 s  |
 |     analytical result      | 0.121661 |    -     |      -      |      -      |      -       |
-| exp/exp + control variates | 0.122485 | 0.000010 |  0.122486   |  0.122489   |      -       |
+| exp/exp + control variates | 0.120944 | 0.000025 |  0.120944   |  0.120944   |      -       |
