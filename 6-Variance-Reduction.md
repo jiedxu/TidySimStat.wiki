@@ -1,9 +1,22 @@
 
+## 1,  Variance-Reduction Techniques
 
-- Estimate the integral by simulation (the crude Monte Carlo estimator). Use eg. an estimator based on 100 samples and present the result as the point estimator and a confidence interval.
-- Estimate the integral using antithetic variables, with comparable computer resources.
+### 1.4,  Stratified Sampling Estimator
 
-## 1,  Calculate Integral using Variance-Reduction Techniques
+```matlab
+vecU = zeros(nSample);
+matU = rand(nSample, 10);
+for i = 1:length(matU(:, 1))
+    w_i = 0;
+    for j = 1:10
+        w_i = w_i + exp((j - 1 + matU(i, j)) / 10);
+    end
+    vecU(i) = w_i / 10;
+end
+funcSim = @(w) w;
+```
+
+## 2,  Calculate a Simple Integral using Variance-Reduction Techniques
 
 ```matlab
 nSample = 10000;
@@ -17,7 +30,7 @@ nSample = 10000;
 | stratified |    -     | 1.718170 | 0.000265 |  0.013355 s  |
 | analytical | 1.718281 |    -     |    -     |      -       |
 
-## 2,  Use Control Variates in Exercise 4
+## 3,  Use Control Variates in Exercise 4
 
 ```matlab
 nServer = 10;

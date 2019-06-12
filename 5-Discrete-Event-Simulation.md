@@ -1,6 +1,6 @@
 
 
-Renewal process is the sum of independent non-negative distribution, and Poisson process is the easiest renewal process.
+<!-- Renewal process is the sum of independent non-negative distribution, and Poisson process is the easiest renewal process.
 
 Most of the time, Poisson distribution can do the job.
 
@@ -22,9 +22,8 @@ If `mean(thetaHat) == theta`, `thetaHat` is central.
 
 offered traffic , and number of servers are the only two input parameters.
 
-poisson process: sum of independently exponential distributed intervals.
+poisson process: sum of independently exponential distributed intervals. -->
 
----
 ## 1,  Exercise 4.1: Blocking System with Poisson Process
 
 Write a discrete event simulation program for a blocking system:
