@@ -25,7 +25,7 @@ offered traffic , and number of servers are the only two input parameters.
 poisson process: sum of independently exponential distributed intervals.
 
 ---
-## Exercise 4.1: Blocking System with Poisson Process
+## 1,  Exercise 4.1: Blocking System with Poisson Process
 
 Write a discrete event simulation program for a blocking system:
 
@@ -41,36 +41,29 @@ The structure of the program:
 setup.m
     | startSim.m
     | calErlangsFormula.m
-backup.m
+test.m
 ./images
 ```
 
-### Prototype 1
-
-mean service time = 8 time units, mean time between customers = 1 time unit (corresponding to an offered traffic of 8 erlang), 10 x 10.000 customers.
+### 1.1,  Prototype 1
 
 ```matlab
 nServer = 10;
-nCustomer = 10000;
+nCustomer = 12000;
+nSim = 100;
+nStable = 2000;
+clockSimZero = 0;
 lambda = 8;
 mu = 1;
 ```
 
+|           Method           |   Mean   | Variance | Lower Bound | Upper Bound | Elapsed Time |
+|:--------------------------:|:--------:|:--------:|:-----------:|:-----------:|:------------:|
+|          exp/exp           | 0.121679 | 0.000040 |  0.121930   |  0.121428   | 23.269757 s  |
+|     analytical result      | 0.121661 |    -     |      -      |      -      |      -       |
 
 
-
----
-## Problems to be Solved
-
-1. What is the meaning of N(t) in Poisson process?
-
-The number of arrived customers?
-
-The time of the next customer arrives is exponential distribution.
-
-The event is the arrival of the next customer.
-
-## Exercise 4.2: Block Problem with other Renewal Processes
+## 2,  Exercise 4.2: Block Problem with other Renewal Processes
 
 In the above example substitute the arrival process with a renewal process with
 
