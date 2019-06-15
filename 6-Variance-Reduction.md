@@ -1,6 +1,8 @@
 
 ## 1,  Variance-Reduction Techniques
 
+### 1.3,  The Use of Control Variate
+
 ### 1.4,  Stratified Sampling Estimator
 
 ```matlab
