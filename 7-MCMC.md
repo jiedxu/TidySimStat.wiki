@@ -18,3 +18,16 @@ j: can be the number of customer 2
 ## 1,  Array the 2-D Irregular Sample Space for 8-Direction Random Walk
 
 The algorithm and analysis is shared in [edxu96/RandomWalk2dim.m](https://gist.github.com/edxu96/a506b784d1a8864a188a8aa3ce49cc4d).
+
+## 2,  Parameters in Annealing Simulation
+
+| series | startPosition | tempMax | nSample | coefDecay | costResult | timeElapse | ratioAccept |
+|:------:|:-------------:|:-------:|:-------:|:---------:|:----------:|:----------:|:-----------:|
+|   1    |       1       |    1    | 100000  |     1     |    1585    |   2.6172   |  0.000140   |
+|   2    |       1       |   100   | 100000  |     1     |    1505    |   2.6622   |  0.005970   |
+|   3    |       1       |   100   | 1000000 |     1     |    1226    |  25.4295   |  0.000609   |
+
+### Questions
+
+1. Should we remember the optimal value?
+2. The decreasing rate annealing temperature should not be too fast.
