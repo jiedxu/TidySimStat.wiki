@@ -23,13 +23,32 @@ The algorithm and analysis is shared in [edxu96/RandomWalk2dim.m](https://gist.g
 
 ## 2,  Exercise 7: Parameters and Results in Simulated Annealing
 
-| series | startPosition | tempMax | nSample | coefDecay | costResult | timeElapse | ratioAccept | fig |
-|:------:|:-------------:|:-------:|:-------:|:---------:|:----------:|:----------:|:-----------:|:---:|
-|   1    |       1       |    1    | 100000  |    0.5    |    1585    |   2.6172   |  0.000140   |     |
-|   2    |       1       |   100   | 100000  |    0.5    |    1505    |   2.6622   |  0.005970   |  2  |
-|   3    |       1       |   100   | 1000000 |    0.5    |    1191    |  27.0860   |  0.000571   |  3  |
-|   4    |       1       |   100   | 1000000 |    0.4    |    1022    |  28.1995   |  0.002975   |  4  |
-|   5    |       1       |   100   | 1000000 |   0.45    |    946     |  27.2704   |  0.001052   |  5  |
+### 2.1,  Annealing Temperature
+
+More control parameters are added in the cooling scheme. `tempMax` is the temperature when `k = 0`, which is also the maximum possible temperature. `coefStretch` and `coefDecay` together control the decaying speed of the temperature, the default values of which are 1 and 0.5.
+
+```matlab
+function [temp] = calTemp(k, tempMax, coefDecay, coefStretch)
+    temp = tempMax / (1 + coefStretch * k)^coefDecay;
+end
+```
+
+The differential function of `calTemp` is the following equation, which shows the decaying speed.
+```
+d calTemp(k) / d k = - coefDecay * tempMax * (1 + coefStretch * k)^(- coefDecay - 1)
+```
+
+### 2.2,  Optimization Result
+
+| series | startPosition | tempMax | nSample | coefDecay | coefStretch | costResult | timeElapse | ratioAccept | fig |
+|:------:|:-------------:|:-------:|:-------:|:---------:|:-----------:|:----------:|:----------:|:-----------:|:---:|
+|   1    |       1       |    1    | 100000  |    0.5    |      1      |    1585    |   2.6172   |  0.000140   |     |
+|   2    |       1       |   100   | 100000  |    0.5    |      1      |    1505    |   2.6622   |  0.005970   |  2  |
+|   3    |       1       |   100   | 1000000 |    0.5    |      1      |    1191    |  27.0860   |  0.000571   |  3  |
+|   4    |       1       |   100   | 1000000 |    0.4    |      1      |    1022    |  28.1995   |  0.002975   |  4  |
+|   5    |       1       |   100   | 1000000 |   0.45    |      1      |    946     |  27.2704   |  0.001052   |  5  |
+
+The series of the temperatures and objective values are plotted in the following graph.
 
 ![Illustration of the Simulation Process](https://github.com/edxu96/StochasticSim/blob/master/images/7/6.png)
 

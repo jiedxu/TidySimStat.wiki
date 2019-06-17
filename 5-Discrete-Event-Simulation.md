@@ -41,8 +41,13 @@ mu = 1;
 
 In the above example substitute the arrival process with a renewal process with
 
-1. Erlang distributed inter arrival times. The Erlang distribution should have a mean of 1.
-2. Hyper exponential inter arrival times.
+### 2.1,  Erlang distributed inter-arrival times.
+
+The Erlang distribution should have a mean of 1.
+
+
+
+### 2.2,  Hyper Exponential Inter-arrival times.
 
 The parameters for the hyper exponential distribution should be:
 
@@ -52,6 +57,9 @@ lambda1 = 0.8333;
 p2 = 0.2;
 lambda2 = 5.0;
 ```
+###
+
+Finally experiment with different service time distributions. Suggestions are constant service timeand Pareto distributed service times,for Pareto will k = 1.05 and k = 2.05 be interesting choices. It is recommended that the service time distribution has the same mean (8).
 
 ## 3,  Note
 
