@@ -56,15 +56,13 @@ From the table, we can say that the cooling scheme does affect the result.
 
 The time series of the temperatures and objective values from experiment 4 are plotted in the following graph.
 
-![Illustration of the Simulation Process](https://github.com/edxu96/StochasticSim/blob/master/images/7/4.png)
+![Illustration of the Simulation Process](https://github.com/edxu96/StochasticSim/blob/master/images/7/best.png)
 
 ## 3,  Questions
 
-1. Should we remember the optimal value?
-2. The decreasing rate annealing temperature should not be too fast.
-3. when multiple state variables, how to choose the j
+1. when multiple state variables, how to choose the j
 
-## 3,  Notes
+## 4,  Notes
 
 The number of busy lines in a trunk group (Erlang system) is given by a truncated Poisson distribution
 
