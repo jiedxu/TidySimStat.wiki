@@ -1,24 +1,8 @@
 
 ## 1,  Variance-Reduction Techniques
 
-### 1.3,  The Use of Control Variate
 
-### 1.4,  Stratified Sampling Estimator
-
-```matlab
-vecU = zeros(nSample);
-matU = rand(nSample, 10);
-for i = 1:length(matU(:, 1))
-    w_i = 0;
-    for j = 1:10
-        w_i = w_i + exp((j - 1 + matU(i, j)) / 10);
-    end
-    vecU(i) = w_i / 10;
-end
-funcSim = @(w) w;
-```
-
-## 2,  Calculate a Simple Integral using Variance-Reduction Techniques
+## 2,  Exercise 5: Calculate a Simple Integral using Variance-Reduction Techniques
 
 ```matlab
 nSample = 10000;

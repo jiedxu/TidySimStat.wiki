@@ -1,29 +1,4 @@
 
-
-<!-- Renewal process is the sum of independent non-negative distribution, and Poisson process is the easiest renewal process.
-
-Most of the time, Poisson distribution can do the job.
-
-Alternative distributions for non-negative random variables:
-- Hyper Exponential
-- Erlang / Gamma
-- Log Normal
-- Pareto
-
-Log normal and Pareto distribution is generally only treatable by simulation.
-
-`thetaHat` estimator
-
-If `mean(thetaHat) == theta`, `thetaHat` is central.
-
-`lambda` arrival time
-
-`mu` service time
-
-offered traffic , and number of servers are the only two input parameters.
-
-poisson process: sum of independently exponential distributed intervals. -->
-
 ## 1,  Exercise 4.1: Blocking System with Poisson Process
 
 Write a discrete event simulation program for a blocking system:
@@ -56,10 +31,10 @@ lambda = 8;
 mu = 1;
 ```
 
-|           Method           |   Mean   | Variance | Lower Bound | Upper Bound | Elapsed Time |
-|:--------------------------:|:--------:|:--------:|:-----------:|:-----------:|:------------:|
-|          exp/exp           | 0.121679 | 0.000040 |  0.121930   |  0.121428   | 23.269757 s  |
-|     analytical result      | 0.121661 |    -     |      -      |      -      |      -       |
+|      Method       |   Mean   | Variance | Lower Bound | Upper Bound | Elapsed Time |
+|:-----------------:|:--------:|:--------:|:-----------:|:-----------:|:------------:|
+|     exp / exp     | 0.121679 | 0.000040 |  0.121428   |  0.121930   | 23.269757 s  |
+| analytical result | 0.121661 |    -     |      -      |      -      |      -       |
 
 
 ## 2,  Exercise 4.2: Block Problem with other Renewal Processes
@@ -77,3 +52,29 @@ lambda1 = 0.8333;
 p2 = 0.2;
 lambda2 = 5.0;
 ```
+
+## 3,  Note
+
+Renewal process is the sum of independent non-negative distribution, and Poisson process is the easiest renewal process.
+
+Most of the time, Poisson distribution can do the job.
+
+Alternative distributions for non-negative random variables:
+- Hyper Exponential
+- Erlang / Gamma
+- Log Normal
+- Pareto
+
+Log normal and Pareto distribution is generally only treatable by simulation.
+
+`thetaHat` estimator
+
+If `mean(thetaHat) == theta`, `thetaHat` is central.
+
+`lambda` arrival time
+
+`mu` service time
+
+offered traffic , and number of servers are the only two input parameters.
+
+poisson process: sum of independently exponential distributed intervals.

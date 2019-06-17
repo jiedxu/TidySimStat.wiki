@@ -1,5 +1,46 @@
 
 
+
+## 1,  Exercise 6: Random Walk Metropolis-Hastings Simulation of the Queue Problem
+
+### 1.1,  1-D Result
+
+
+
+### 1.2,  2 Kinds of Customers Simulation Result
+
+![Random Walk MH 2-D](https://github.com/edxu96/StochasticSim/blob/master/images/6/HM2D.png)
+
+### 1.3,  2 Kinds of Customers Simulation Result using Gibbs Sampler
+
+![Random Walk Gibbs Sampler 2-D 1](https://github.com/edxu96/StochasticSim/blob/master/images/6/GibbsSampler_2.png)
+
+![Random Walk Gibbs Sampler 2-D 2](https://github.com/edxu96/StochasticSim/blob/master/images/6/GibbsSampler_3.png)
+
+### 1.2,  Array the 2-D Irregular Sample Space for 8-Direction Random Walk
+
+The algorithm and analysis is shared in [edxu96/RandomWalk2dim.m](https://gist.github.com/edxu96/a506b784d1a8864a188a8aa3ce49cc4d).
+
+## 2,  Exercise 7: Parameters and Results in Simulated Annealing
+
+| series | startPosition | tempMax | nSample | coefDecay | costResult | timeElapse | ratioAccept | fig |
+|:------:|:-------------:|:-------:|:-------:|:---------:|:----------:|:----------:|:-----------:|:---:|
+|   1    |       1       |    1    | 100000  |    0.5    |    1585    |   2.6172   |  0.000140   |     |
+|   2    |       1       |   100   | 100000  |    0.5    |    1505    |   2.6622   |  0.005970   |  2  |
+|   3    |       1       |   100   | 1000000 |    0.5    |    1191    |  27.0860   |  0.000571   |  3  |
+|   4    |       1       |   100   | 1000000 |    0.4    |    1022    |  28.1995   |  0.002975   |  4  |
+|   5    |       1       |   100   | 1000000 |   0.45    |    946     |  27.2704   |  0.001052   |  5  |
+
+![Illustration of the Simulation Process](https://github.com/edxu96/StochasticSim/blob/master/images/7/6.png)
+
+## 3,  Questions
+
+1. Should we remember the optimal value?
+2. The decreasing rate annealing temperature should not be too fast.
+3. when multiple state variables, how to choose the j
+
+## 3,  Notes
+
 The number of busy lines in a trunk group (Erlang system) is given by a truncated Poisson distribution
 
 Generate values from this distribution by applying the Metropolis-Hastings algorithm, verify with a chi-square test. You can use the parameter values from exercise 4.
@@ -8,28 +49,3 @@ When do chi-square test, use counts instead of probabilities.
 
 i: can be the number of customer 1
 j: can be the number of customer 2
-
-## Questions
-
-1. when multiple state variables, how to choose the j
-2. conditional probabilities
-
-
-## 1,  Array the 2-D Irregular Sample Space for 8-Direction Random Walk
-
-The algorithm and analysis is shared in [edxu96/RandomWalk2dim.m](https://gist.github.com/edxu96/a506b784d1a8864a188a8aa3ce49cc4d).
-
-## 2,  Parameters in Annealing Simulation
-
-| series | startPosition | tempMax | nSample | coefDecay | costResult | timeElapse | ratioAccept | fig |
-|:------:|:-------------:|:-------:|:-------:|:---------:|:----------:|:----------:|:-----------:|:---:|
-|   1    |       1       |    1    | 100000  |    0.5    |    1585    |   2.6172   |  0.000140   |     |
-|   2    |       1       |   100   | 100000  |    0.5    |    1505    |   2.6622   |  0.005970   |  2  | 
-|   3    |       1       |   100   | 1000000 |    0.5    |    1226    |  25.4295   |  0.000609   |     |
-
-![]()
-
-### Questions
-
-1. Should we remember the optimal value?
-2. The decreasing rate annealing temperature should not be too fast.
