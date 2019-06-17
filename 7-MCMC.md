@@ -21,11 +21,13 @@ The algorithm and analysis is shared in [edxu96/RandomWalk2dim.m](https://gist.g
 
 ## 2,  Parameters in Annealing Simulation
 
-| series | startPosition | tempMax | nSample | coefDecay | costResult | timeElapse | ratioAccept |
-|:------:|:-------------:|:-------:|:-------:|:---------:|:----------:|:----------:|:-----------:|
-|   1    |       1       |    1    | 100000  |     1     |    1585    |   2.6172   |  0.000140   |
-|   2    |       1       |   100   | 100000  |     1     |    1505    |   2.6622   |  0.005970   |
-|   3    |       1       |   100   | 1000000 |     1     |    1226    |  25.4295   |  0.000609   |
+| series | startPosition | tempMax | nSample | coefDecay | costResult | timeElapse | ratioAccept | fig |
+|:------:|:-------------:|:-------:|:-------:|:---------:|:----------:|:----------:|:-----------:|:---:|
+|   1    |       1       |    1    | 100000  |    0.5    |    1585    |   2.6172   |  0.000140   |     |
+|   2    |       1       |   100   | 100000  |    0.5    |    1505    |   2.6622   |  0.005970   |  2  | 
+|   3    |       1       |   100   | 1000000 |    0.5    |    1226    |  25.4295   |  0.000609   |     |
+
+![]()
 
 ### Questions
 

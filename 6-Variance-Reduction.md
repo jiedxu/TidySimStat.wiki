@@ -47,3 +47,6 @@ clockSimZero = 0;
 |          exp/exp           | 0.121679 | 0.000040 |  0.121930   |  0.121428   | 23.269757 s  |
 |     analytical result      | 0.121661 |    -     |      -      |      -      |      -       |
 | exp/exp + control variates | 0.121705 | 0.000025 |  0.121905   |  0.121504   |      -       |
+
+
+importance sampling
