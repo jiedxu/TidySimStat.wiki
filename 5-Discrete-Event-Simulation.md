@@ -31,40 +31,15 @@ lambda = 8;
 mu = 1;
 ```
 
-|      Method       |   Mean   | Variance | Lower Bound | Upper Bound | Elapsed Time |
-|:-----------------:|:--------:|:--------:|:-----------:|:-----------:|:------------:|
-|     exp / exp     | 0.121679 | 0.000040 |  0.121428   |  0.121930   | 23.269757 s  |
-| analytical result | 0.121661 |    -     |      -      |      -      |      -       |
-
-
-## 2,  Exercise 4.2: Block Problem with other Renewal Processes
-
-In the above example substitute the arrival process with a renewal process with
-
-### 2.1,  Erlang Distributed Inter-arrival Time.
-
-The Erlang distribution should have a mean of 1.
-
-### 2.2,  Hyper Exponential Inter-arrival Time.
-
-The parameters for the hyper exponential distribution should be:
-
-```matlab
-p1 = 0.8;
-lambda1 = 0.8333;
-p2 = 0.2;
-lambda2 = 5.0;
-```
-
-### 2.1,  Constant Service Time
-
-8
-
-### 2.2,  Pareto Distributed Service Time
-
-k = 1.05 and k = 2.05
-
-same mean (8)
+| Inter-Arrival Time |      Service Time       |   Mean   | Variance | Lower Bound | Upper Bound | Elapsed Time |     |     |
+|:------------------:|:-----------------------:|:--------:|:--------:|:-----------:|:-----------:|:------------:| --- | --- |
+|       exp(1)       |         exp(8)          | 0.121679 | 0.000040 |  0.121428   |  0.121930   | 23.269757 s  |     |     |
+|       exp(1)       |         exp(8)          | 0.121661 |    -     |      -      |      -      |      -       |     |     |
+|     Erlang(1)      |         exp(8)          |          |          |             |             |              |     |     |
+|   hyper-exp(0.8    |       0.833, 0.2        |   5.0)   |  exp(8)  |             |             |              |     |     |
+|       exp(1)       |         cons(8)         |          |          |             |             |              |     |     |
+|       exp(1)       | Pareto(1.05, 8*(k-1)/k) |          |          |             |             |              |     |     |
+|       exp(1)       | Pareto(2.05, 8*(k-1)/k) |          |          |             |             |              |     |     |
 
 ## 3,  Note
 
