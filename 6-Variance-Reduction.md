@@ -18,14 +18,6 @@ nSample = 10000;
 
 ## 3,  Use Control Variates in Exercise 4
 
-```matlab
-nServer = 10;
-nCustomer = 12000;
-nSim = 100;
-nStable = 2000;
-clockSimZero = 0;
-```
-
 |           Method           |   Mean   | Variance | Lower Bound | Upper Bound | Elapsed Time |
 |:--------------------------:|:--------:|:--------:|:-----------:|:-----------:|:------------:|
 |          exp/exp           | 0.121679 | 0.000040 |  0.121930   |  0.121428   | 23.269757 s  |

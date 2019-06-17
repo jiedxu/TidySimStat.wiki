@@ -1,35 +1,5 @@
 
-## 1,  Exercise 4.1: Blocking System with Poisson Process
-
-Write a discrete event simulation program for a blocking system:
-
-- a system with `nServer` service units (servers) and no waiting room.
-- The arrival process is modeled as a Poisson process. `mu`
-- Choose first the service time distribution as exponential. `lambda`
-- Record the fraction of blocked customers `b`, which is the probability that a customer gets blocked (can't obtain service), and a confidence interval for this fraction.
-- The program should take the offered traffic `offeredTraffic = lambda / mu` and `nServer` as input parameters `theta`.
-
-The structure of the program:
-
-```
-setup.m
-    | startSim.m
-    | calErlangsFormula.m
-test.m
-./images
-```
-
-### 1.1,  Prototype 1
-
-```matlab
-nServer = 10;
-nCustomer = 12000;
-nSim = 100;
-nStable = 2000;
-clockSimZero = 0;
-lambda = 8;
-mu = 1;
-```
+## 1,  Exercise 4: Blocking System
 
 |  Series  |      Inter-Arrival Time       |      Service Time       |   Mean   | Variance | Lower Bound | Upper Bound | Elapsed Time |
 |:--------:|:-----------------------------:|:-----------------------:|:--------:|:--------:|:-----------:|:-----------:|:------------:|
@@ -41,7 +11,7 @@ mu = 1;
 |    5     |            exp(1)             | Pareto(1.05, 8*(k-1)/k) | 1.001194 | 0.000071 |  1.000859   |  1.001529   | 17.601247 s  |
 |    6     |            exp(1)             | Pareto(2.05, 8*(k-1)/k) | 0.998682 | 0.000109 |  0.998267   |  0.999098   | 19.684202 s  |
 
-## 3,  Note
+## 2,  Note
 
 Renewal process is the sum of independent non-negative distribution, and Poisson process is the easiest renewal process.
 

@@ -7,11 +7,14 @@
 
 
 
-### 1.2,  2 Kinds of Customers Simulation Result
+### 1.2,  Result of Simulation with Two State Variables
+
+The red points shows the theoretical result. It can be seen than the result using ordinary Metropolis-Hastings is not
+very satisfying, while we can get very good result by using Gibbs Sampler.
 
 ![Random Walk MH 2-D](https://github.com/edxu96/StochasticSim/blob/master/images/6/HM2D.png)
 
-### 1.3,  2 Kinds of Customers Simulation Result using Gibbs Sampler
+### 1.3,  Result of Simulation with Two State Variables using Gibbs Sampler
 
 ![Random Walk Gibbs Sampler 2-D 1](https://github.com/edxu96/StochasticSim/blob/master/images/6/GibbsSampler_2.png)
 
@@ -33,7 +36,8 @@ function [temp] = calTemp(k, tempMax, coefDecay, coefStretch)
 end
 ```
 
-The differential function of `calTemp` is the following equation, which shows the decaying speed.
+The differentiation of of `calTemp` is the following equation, which indicates the decaying speed.
+
 ```
 d calTemp(k) / d k = - coefDecay * tempMax * (1 + coefStretch * k)^(- coefDecay - 1)
 ```
@@ -48,9 +52,11 @@ d calTemp(k) / d k = - coefDecay * tempMax * (1 + coefStretch * k)^(- coefDecay 
 |   4    |       1       |   100   | 1000000 |    0.4    |      1      |    1022    |  28.1995   |  0.002975   |  4  |
 |   5    |       1       |   100   | 1000000 |   0.45    |      1      |    946     |  27.2704   |  0.001052   |  5  |
 
-The series of the temperatures and objective values are plotted in the following graph.
+From the table, we can say that the cooling scheme does affect the result.
 
-![Illustration of the Simulation Process](https://github.com/edxu96/StochasticSim/blob/master/images/7/6.png)
+The time series of the temperatures and objective values from experiment 4 are plotted in the following graph.
+
+![Illustration of the Simulation Process](https://github.com/edxu96/StochasticSim/blob/master/images/7/4.png)
 
 ## 3,  Questions
 
@@ -62,7 +68,8 @@ The series of the temperatures and objective values are plotted in the following
 
 The number of busy lines in a trunk group (Erlang system) is given by a truncated Poisson distribution
 
-Generate values from this distribution by applying the Metropolis-Hastings algorithm, verify with a chi-square test. You can use the parameter values from exercise 4.
+Generate values from this distribution by applying the Metropolis-Hastings algorithm, verify with a chi-square test.
+You can use the parameter values from exercise 4.
 
 When do chi-square test, use counts instead of probabilities.
 
