@@ -1,5 +1,5 @@
 
-## 1,  Exercise 4: Blocking System
+## 1,  Exercise 4: Discrete Event Simulation of Blocking System
 
 |  Series  |      Inter-Arrival Time       |      Service Time       |   Mean   | Variance | Lower Bound | Upper Bound | Elapsed Time |
 |:--------:|:-----------------------------:|:-----------------------:|:--------:|:--------:|:-----------:|:-----------:|:------------:|

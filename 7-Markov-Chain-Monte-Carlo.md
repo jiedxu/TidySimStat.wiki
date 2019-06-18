@@ -5,20 +5,34 @@
 
 ### 1.1,  1-D Result
 
+![Random Walk MH](https://github.com/edxu96/StochasticSim/blob/master/outputs/6/HM2D.png)
 
+```
+chiSquare = 8.603061 ;
+pValue = 0.570142 ;
+chiQuareCritical = 18.307038 ;
+accept H0;
+```
 
 ### 1.2,  Result of Simulation with Two State Variables
 
 The red points shows the theoretical result. It can be seen than the result using ordinary Metropolis-Hastings is not
 very satisfying, while we can get very good result by using Gibbs Sampler.
 
-![Random Walk MH 2-D](https://github.com/edxu96/StochasticSim/blob/master/images/6/HM2D.png)
+![Random Walk MH 2-D](https://github.com/edxu96/StochasticSim/blob/master/outputs/6/HM2D.png)
 
 ### 1.3,  Result of Simulation with Two State Variables using Gibbs Sampler
 
 ![Random Walk Gibbs Sampler 2-D 1](https://github.com/edxu96/StochasticSim/blob/master/images/6/GibbsSampler_2.png)
 
 ![Random Walk Gibbs Sampler 2-D 2](https://github.com/edxu96/StochasticSim/blob/master/images/6/GibbsSampler_3.png)
+
+```
+chiSquare = 71.384375 ;
+pValue = 0.274037 ;
+chiQuareCritical = 84.820645 ;
+accept H0;
+```
 
 ### 1.2,  Array the 2-D Irregular Sample Space for 8-Direction Random Walk
 
@@ -54,9 +68,9 @@ d calTemp(k) / d k = - coefDecay * tempMax * (1 + coefStretch * k)^(- coefDecay 
 
 From the table, we can say that the cooling scheme does affect the result.
 
-The time series of the temperatures and objective values from experiment 4 are plotted in the following graph.
+The time series of the temperatures and objective values from experiment 6 are plotted in the following graph.
 
-![Illustration of the Simulation Process](https://github.com/edxu96/StochasticSim/blob/master/images/7/best.png)
+![Illustration of the Simulation Process](https://github.com/edxu96/StochasticSim/blob/master/images/7/6.png)
 
 ## 3,  Questions
 
