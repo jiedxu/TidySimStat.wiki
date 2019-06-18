@@ -5,7 +5,7 @@
 
 ### 1.1,  1-D RW-MH Result
 
-![RW-MH 1-D](https://github.com/edxu96/StochasticSim/blob/master/outputs/6/6.png)
+![RW-MH 1-D](https://github.com/edxu96/StochasticSim/blob/master/results/6/1.png)
 
 ```
 Perform Chi-Square Test:
@@ -20,7 +20,7 @@ Perform Chi-Square Test:
 
 The red points shows the theoretical result. It can be seen than the result using ordinary Metropolis-Hastings is not very satisfying, while we can get very good result by using Gibbs Sampler.
 
-![RW-MH 2-D](https://github.com/edxu96/StochasticSim/blob/master/images/6/HM2D.png)
+![RW-MH 2-D](https://github.com/edxu96/StochasticSim/blob/master/results/6/2.png)
 
 ```
 Perform Chi-Square Test:
@@ -30,6 +30,8 @@ Perform Chi-Square Test:
     chiQuareCritical = 84.820645 ;
     Reject H0.
 ```
+
+![RW-MH 2-D](https://github.com/edxu96/StochasticSim/blob/master/results/6/4.png)
 
 ```
 Perform Chi-Square Test:
@@ -42,9 +44,7 @@ Perform Chi-Square Test:
 
 ### 1.3,  Result of Simulation with Two State Variables using Gibbs Sampler
 
-![Random Walk Gibbs Sampler 2-D 1](https://github.com/edxu96/StochasticSim/blob/master/images/6/GibbsSampler_2.png)
-
-![Random Walk Gibbs Sampler 2-D 2](https://github.com/edxu96/StochasticSim/blob/master/images/6/GibbsSampler_3.png)
+![Random Walk Gibbs Sampler 2-D](https://github.com/edxu96/StochasticSim/blob/master/results/6/3.png)
 
 ```
 Perform Chi-Square Test:
@@ -60,7 +60,7 @@ Perform Chi-Square Test:
 |  1  |  1  |     Direct      | 1000000 |  8.603061  |  18.307038 (0.05)   | false  |
 |  2  |  2  |     Direct      | 1000000 | 243.148627 |  84.820645 (0.05)   |  true  |
 |  3  |  2  |  Gibbs Sampler  | 1000000 | 71.384375  |  84.820645 (0.05)   | false  |
-|  4  |  2  | Coordinate-Wise | 1000000 | 239.480581 |  84.820645 (0.05)   |  true  | 
+|  4  |  2  | Coordinate-Wise | 1000000 | 239.480581 |  84.820645 (0.05)   |  true  |
 
 ### 1.2,  Array the 2-D Irregular Sample Space for 8-Direction Random Walk
 
