@@ -26,3 +26,9 @@ function testChiSquare(vecObs, vecExp, alpha)
     end
 end
 ```
+
+## Confidence Interval
+
+```matlab
+
+```
