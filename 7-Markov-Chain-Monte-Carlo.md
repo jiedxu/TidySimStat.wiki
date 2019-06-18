@@ -8,10 +8,12 @@
 ![Random Walk MH](https://github.com/edxu96/StochasticSim/blob/master/outputs/6/6.png)
 
 ```
-chiSquare = 8.603061 ;
-pValue = 0.570142 ;
-chiQuareCritical = 18.307038 ;
-accept H0;
+Perform Chi-Square Test:
+    alpha = 0.05;
+    chiSquare = 8.603061 ;
+    pValue = 0.570142 ;
+    chiQuareCritical = 18.307038 ;
+    Accept H0.
 ```
 
 ### 1.2,  Result of Simulation with Two State Variables
@@ -28,10 +30,12 @@ very satisfying, while we can get very good result by using Gibbs Sampler.
 ![Random Walk Gibbs Sampler 2-D 2](https://github.com/edxu96/StochasticSim/blob/master/images/6/GibbsSampler_3.png)
 
 ```
-chiSquare = 71.384375 ;
-pValue = 0.274037 ;
-chiQuareCritical = 84.820645 ;
-accept H0;
+Perform Chi-Square Test:
+    alpha = 0.05;
+    chiSquare = 71.384375 ;
+    pValue = 0.274037 ;
+    chiQuareCritical = 84.820645 ;
+    Accept H0.
 ```
 
 ### 1.2,  Array the 2-D Irregular Sample Space for 8-Direction Random Walk
