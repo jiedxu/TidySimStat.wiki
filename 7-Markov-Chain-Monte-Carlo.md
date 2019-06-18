@@ -5,7 +5,7 @@
 
 ### 1.1,  1-D Result
 
-![Random Walk MH](https://github.com/edxu96/StochasticSim/blob/master/outputs/6/HM2D.png)
+![Random Walk MH](https://github.com/edxu96/StochasticSim/blob/master/outputs/6/6.png)
 
 ```
 chiSquare = 8.603061 ;
@@ -19,7 +19,7 @@ accept H0;
 The red points shows the theoretical result. It can be seen than the result using ordinary Metropolis-Hastings is not
 very satisfying, while we can get very good result by using Gibbs Sampler.
 
-![Random Walk MH 2-D](https://github.com/edxu96/StochasticSim/blob/master/outputs/6/HM2D.png)
+![Random Walk MH 2-D](https://github.com/edxu96/StochasticSim/blob/master/images/6/HM2D.png)
 
 ### 1.3,  Result of Simulation with Two State Variables using Gibbs Sampler
 
