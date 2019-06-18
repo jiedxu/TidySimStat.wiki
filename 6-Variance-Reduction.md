@@ -18,11 +18,11 @@ nSample = 10000;
 
 ## 3,  Use Control Variates in Exercise 4
 
-|           Method           |   Mean   | Variance | Lower Bound | Upper Bound | Elapsed Time |
-|:--------------------------:|:--------:|:--------:|:-----------:|:-----------:|:------------:|
-|          exp/exp           | 0.121679 | 0.000040 |  0.121428   |  0.121930   | 23.269757 s  |
-|     analytical result      | 0.121661 |    -     |      -      |      -      |      -       |
-| exp/exp + control variates | 0.121705 | 0.000025 |  0.121504   |  0.121905   |      -       |
+|        Method        |   Mean   | Variance | Lower Bound | Upper Bound | Elapsed Time |
+|:--------------------:|:--------:|:--------:|:-----------:|:-----------:|:------------:|
+|       exp/exp        | 0.121679 | 0.000040 |  0.121428   |  0.121930   | 23.269757 s  |
+|  analytical result   | 0.121661 |    -     |      -      |      -      |      -       |
+| e/e control variates | 0.121705 | 0.000025 |  0.121504   |  0.121905   |      -       |
 
 
 importance sampling

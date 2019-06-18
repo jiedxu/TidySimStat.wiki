@@ -30,5 +30,12 @@ end
 ## Confidence Interval
 
 ```matlab
-
+function [ boundLower, boundUpper ] = calInteConf(vecResult)
+    n = length(vecResult);
+    expect = mean(vecResult);
+    stdErrorSquare = sum((vecResult - expect).^2) / (n - 1);
+    % stdErrorSquare = (sum(vecResult.^2) - n * expect^2) / (n - 1);
+    boundLower = expect - sqrt(stdErrorSquare / n) * tpdf(0.05 / 2, n - 1);
+    boundUpper = expect + sqrt(stdErrorSquare / n) * tpdf(0.05 / 2, n - 1);
+end
 ```

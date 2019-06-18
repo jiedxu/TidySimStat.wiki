@@ -14,13 +14,17 @@ Test the method: Simulate `n = 200` Pareto distributed random variates with `bet
 Compare the precision of the estimated median with the precision of the estimated mean.
 
 ```
-#### 1, Generate Observations ##################################################
-Simulation of Pareto Distribution, with beta = 1.000000, and k = 2.050000.
-Expect = 1.924059, theoretically = 1.952381.
-Variance = 10.999393, theoretically = 37.188209.
-#### 2, Bootstrap Data Sets ####################################################
-#### 3, Analyze the Result #####################################################
-mean(vecMedian) = 1.398164, var(vecMedian) = 0.000057.
-mean(vecExpect) = 1.926458, var(vecExpect) = 0.000387.
+#### 1, Set Parameters #########################################################
+beta = 1.000000, k = 2.050000, nSet = 100.000000, nObs = 10000.000000.
+#### 2, Generate Observations ##################################################
+mean(vecXx) = 1.969880.
+median(vecXx) = 1.386831.
+var(vecXx) = 20.051294.
+#### 3, Bootstrap Data Sets ####################################################
+#### 4, Analyze the Result #####################################################
+mean(vecMedian) = 1.387825, var(vecMedian) = 0.000032.
+mean(vecMean) = 1.980325, var(vecMean) = 0.001982.
+mean(vecVar) = 21.720823, var(vecVar) = 60.436345.
+Theoretically, mean = 1.952381, var = 37.188209.
 #### End #######################################################################
 ```
