@@ -4,17 +4,13 @@
 
 ## 2,  Exercise 5: Calculate a Simple Integral using Variance-Reduction Techniques
 
-```matlab
-nSample = 10000;
-```
-
-|   Method   |  Result  |   Mean   | Variance | Elapsed Time |
-|:----------:|:--------:|:--------:|:--------:|:------------:|
-|   crude    |    -     | 1.717601 | 0.241637 |  0.005231 s  |
-| antithetic |    -     | 1.718359 | 0.003921 |  0.004482 s  |
-|  control   |    -     | 1.716862 | 0.003966 |  0.163790 s  |
-| stratified |    -     | 1.718170 | 0.000265 |  0.013355 s  |
-| analytical | 1.718281 |    -     |    -     |      -       |
+|   Method   |  Result  | nSample |   Mean   | Variance | Lower Bound | Upper Bound | Elapsed Time |
+|:----------:|:--------:|:-------:|:--------:|:--------:|:-----------:|:-----------:|:------------:|
+|   crude    |    -     |  10000  | 1.722460 | 0.244188 |  1.712773   |  1.732146   |  0.011881 s  |
+| antithetic |    -     |  10000  | 1.718064 | 0.003885 |  1.716842   |  1.719286   |  0.005309 s  |
+|  control   |    -     |  10000  | 1.717911 | 0.003901 |  1.716687   |  1.719136   |  0.007101 s  |
+| stratified |    -     |  10000  | 1.718110 | 0.000263 |  1.718428   |  1.717792   |  0.008605 s  |
+| analytical | 1.718282 |    -    |    -     |    -     |      -      |      -      |      -       |
 
 ## 3,  Use Control Variates in Exercise 4
 
