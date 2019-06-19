@@ -13,39 +13,39 @@ Exercise 8: Bootstrap
 --------------------------------------------------------------------------------
 Set Parameters:
     beta = 1.000000 ;
-    k = 2.050000 ;
-    nObs = 1000000.000000 ;
+    k = 1.050000 ;
+    nObs = 200 ;
 --------------------------------------------------------------------------------
 Analysis of Simulated Pareto Distribution:
-    mean = 1.959579 ;
-    median = 1.402287 ;
-    var = 63.157837 ;
-    ub = 1.975155 ;
-    lb = 1.944003 ;
+    mean = 5.096183 ;
+    median = 1.862766 ;
+    variance = 172.119351 ;
+    ub of mean = 29.096227 ;
+    lb of mean = -18.903861 ;
 --------------------------------------------------------------------------------
 Boostrap:
     nSet = 100 ;
-    timeElapsed = 3.496298 ;
-Analysis of vecMean:
-    mean = 1.959206 ;
-    variance = 0.000066 ;
-    ub = 1.960822 ;
-    lb = 1.957591 ;
-Analysis of vecMedian:
-    mean = 1.402165 ;
-    variance = 0.000000 ;
-    ub = 1.402293 ;
-    lb = 1.402036 ;
-Analysis of vecVar:
-    mean = 64.122443 ;
-    variance = 2920.658019 ;
-    ub = 74.845769 ;
-    lb = 53.399117 ;
+    timeElapsed = 0.025411 ;
+Analysis of vecMean from boostrap:
+    mean = 5.182998 ;
+    variance = 0.874796 ;
+    ub of mean = 5.356576 ;
+    lb of mean = 5.009419 ;
+Analysis of vecMedian from boostrap:
+    mean = 1.884051 ;
+    variance = 0.016174 ;
+    ub of mean = 1.887261 ;
+    lb of mean = 1.880842 ;
+Analysis of vecVar from boostrap:
+    mean = 177.895556 ;
+    variance = 9159.991066 ;
+    ub of variance = 64682366.967646 ;
+    lb of variance = 113229496.819251 ;
 --------------------------------------------------------------------------------
 Theoretically:
-    mean = 1.952381 ;
-    median = 1.402310 ;
-    var = 37.188209 ;
+    mean = 21.000000 ;
+    median = 1.935064 ;
+    We cannot get theoretical value for variance ;
 --------------------------------------------------------------------------------
 ```
 
