@@ -20,27 +20,35 @@ Analysis of Simulated Pareto Distribution:
     mean = 5.096183 ;
     median = 1.862766 ;
     variance = 172.119351 ;
-    ub of mean = 29.096227 ;
-    lb of mean = -18.903861 ;
+    ubMean = 29.096227 ;
+    lbMean = -18.903861 ;
+    ubVar = 156.742619 ;
+    lbVar = 190.867438 ;
 --------------------------------------------------------------------------------
 Boostrap:
     nSet = 100 ;
-    timeElapsed = 0.025411 ;
+    timeElapsed = 0.033649 ;
 Analysis of vecMean from boostrap:
     mean = 5.182998 ;
     variance = 0.874796 ;
-    ub of mean = 5.356576 ;
-    lb of mean = 5.009419 ;
+    ubMean = 5.356576 ;
+    lbMean = 5.009419 ;
+    ubVar = 0.768077 ;
+    lbVar = 1.016229 ;
 Analysis of vecMedian from boostrap:
     mean = 1.884051 ;
     variance = 0.016174 ;
-    ub of mean = 1.887261 ;
-    lb of mean = 1.880842 ;
+    ubMean = 1.887261 ;
+    lbMean = 1.880842 ;
+    ubVar = 0.014201 ;
+    lbVar = 0.018789 ;
 Analysis of vecVar from boostrap:
     mean = 177.895556 ;
     variance = 9159.991066 ;
-    ub of variance = 64682366.967646 ;
-    lb of variance = 113229496.819251 ;
+    ubMean = 1995.436511 ;
+    lbMean = -1639.645399 ;
+    ubVar = 8042.534860 ;
+    lbVar = 10640.934960 ;
 --------------------------------------------------------------------------------
 Theoretically:
     mean = 21.000000 ;
@@ -48,6 +56,15 @@ Theoretically:
     We cannot get theoretical value for variance ;
 --------------------------------------------------------------------------------
 ```
+
+|   Name    |   Method   |    Mean    |    lbMean    |   ubMean    |   Variance   |    lbVar     |    ubVar     |
+|:---------:|:----------:|:----------:|:------------:|:-----------:|:------------:|:------------:|:------------:|
+|   mean    | simulation | (5.096183) |  -18.903861  |  29.096227  |      -       |      -       |      -       | 
+|  median   | simulation | (1.862766) |      -       |      -      |      -       |      -       |      -       |
+| variance  | simulation |     -      |      -       |      -      | (172.119351) | (156.742619) | (190.867438) |
+|  vecMean  | bootstrap  |  5.182998  |   5.009419   |  5.356576   |   0.874796   |   1.016229   |   0.768077   |
+| vecMedian | bootstrap  |  1.884051  |   1.880842   |  1.887261   |   0.016174   |   0.018789   |   0.014201   |
+|  vecVar   | bootstrap  | 177.895556 | -1639.645399 | 1995.436511 | 9159.991066  | 10640.934960 | 8042.534860  |
 
 ## Notes
 
