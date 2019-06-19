@@ -9,6 +9,8 @@ Verify the results by comparing histograms with analytical results and perform t
 
 ```
 --------------------------------------------------------------------------------
+Exercise 3: Simulate Continuous Random Variable
+--------------------------------------------------------------------------------
 Analysis of Simulated exponential Distribution:
     mean = 0.125258 ;
     median = 0.086909 ;
@@ -17,13 +19,19 @@ Analysis of Simulated exponential Distribution:
     lbMean = 0.125162 ;
     ubVar = 0.015526 ;
     lbVar = 0.015662 ;
+Theoretical Result of exponential:
+    mean = 0.125000 ;
+    median = 0.086643 ;
+    variance = 0.015625 ;
 Perform Chi-Square Test:
     alpha = 0.050000 ;
-    chiSquare = 1259568.096996 ;
+    chiSquare = 12363.512273 ;
     pValue = 0.000000 ;
-    chiQuareCritical = 19.675138 ;
+    chiQuareCritical = 145.460740 ;
     Reject H0.
-Accept the null hypothesis at the alpha = 0.05 significance level.
+Perform Sample-StdSample Kolmogorov-Smirnov Test:
+    Accept the null hypothesis at the alpha = 0.05 significance level.
+    pValue = 0.879256 ;
 --------------------------------------------------------------------------------
 Analysis of Simulated normal Distribution:
     mean = 0.004697 ;
@@ -33,71 +41,106 @@ Analysis of Simulated normal Distribution:
     lbMean = -0.001485 ;
     ubVar = 0.993057 ;
     lbVar = 1.001800 ;
+Theoretical Result of normal:
+    mean = 0.000000 ;
+    median = 0.000000 ;
+    variance = 1.000000 ;
 Perform Chi-Square Test:
     alpha = 0.050000 ;
-    chiSquare = 809980.711768 ;
+    chiSquare = 732.657242 ;
     pValue = 0.000000 ;
     chiQuareCritical = 100.748619 ;
     Reject H0.
-Accept the null hypothesis at the alpha = 0.05 significance level.
+Perform Sample-StdSample Kolmogorov-Smirnov Test:
+    Accept the null hypothesis at the alpha = 0.05 significance level.
+    pValue = 0.471892 ;
 --------------------------------------------------------------------------------
 Analysis of Simulated Pareto2.05-1 Distribution:
-    mean = 23.749324 ;
-    median = 4.108724 ;
-    variance = 465006.026177 ;
-    ubMean = 2905.868458 ;
-    lbMean = -2858.369811 ;
-    ubVar = 462977.031465 ;
-    lbVar = 467053.007231 ;
+    mean = 1.947476 ;
+    median = 1.403764 ;
+    variance = 6.290309 ;
+    ubMean = 1.986464 ;
+    lbMean = 1.908489 ;
+    ubVar = 6.262862 ;
+    lbVar = 6.317999 ;
+Theoretical Result of Pareto2.05-1:
+    mean = 1.952381 ;
+    median = 1.402310 ;
+    variance = 37.188209 ;
 Perform Chi-Square Test:
     alpha = 0.050000 ;
-    chiSquare = 918927.534254 ;
+    chiSquare = 269743.309207 ;
     pValue = 0.000000 ;
     chiQuareCritical = 54.572228 ;
     Reject H0.
+Perform Sample-StdSample Kolmogorov-Smirnov Test:
+    Reject the null hypothesis at the alpha = 0.05 significance level.
+    pValue = 0.000000 ;
 --------------------------------------------------------------------------------
 Analysis of Simulated Pareto2.5-1 Distribution:
-    mean = 28.962590 ;
-    median = 5.010639 ;
-    variance = 691561.609424 ;
-    ubMean = 4315.278971 ;
-    lbMean = -4257.353791 ;
-    ubVar = 688544.068211 ;
-    lbVar = 694605.900105 ;
+    mean = 1.665760 ;
+    median = 1.320630 ;
+    variance = 1.720617 ;
+    ubMean = 1.676424 ;
+    lbMean = 1.655095 ;
+    ubVar = 1.713109 ;
+    lbVar = 1.728191 ;
+Theoretical Result of Pareto2.5-1:
+    mean = 1.666667 ;
+    median = 1.319508 ;
+    variance = 2.222222 ;
 Perform Chi-Square Test:
     alpha = 0.050000 ;
-    chiSquare = 2876852.897975 ;
+    chiSquare = 340478.274707 ;
     pValue = 0.000000 ;
     chiQuareCritical = 54.572228 ;
     Reject H0.
+Perform Sample-StdSample Kolmogorov-Smirnov Test:
+    Reject the null hypothesis at the alpha = 0.05 significance level.
+    pValue = 0.000000 ;
 --------------------------------------------------------------------------------
 Analysis of Simulated Pareto3-1 Distribution:
-    mean = 34.755108 ;
-    median = 6.012767 ;
-    variance = 995848.717571 ;
-    ubMean = 6207.050697 ;
-    lbMean = -6137.540481 ;
-    ubVar = 991503.458223 ;
-    lbVar = 1000232.496152 ;
+    mean = 1.500061 ;
+    median = 1.260814 ;
+    variance = 0.682951 ;
+    ubMean = 1.504294 ;
+    lbMean = 1.495828 ;
+    ubVar = 0.679971 ;
+    lbVar = 0.685957 ;
+Theoretical Result of Pareto3-1:
+    mean = 1.500000 ;
+    median = 1.259921 ;
+    variance = 0.750000 ;
 Perform Chi-Square Test:
     alpha = 0.050000 ;
-    chiSquare = 13259858.087211 ;
+    chiSquare = 416911.450314 ;
     pValue = 0.000000 ;
     chiQuareCritical = 54.572228 ;
     Reject H0.
+Perform Sample-StdSample Kolmogorov-Smirnov Test:
+    Reject the null hypothesis at the alpha = 0.05 significance level.
+    pValue = 0.000000 ;
 --------------------------------------------------------------------------------
 Analysis of Simulated Pareto4-1 Distribution:
-    mean = 46.340144 ;
-    median = 8.017023 ;
-    variance = 1770397.720126 ;
-    ubMean = 11019.310079 ;
-    lbMean = -10926.629792 ;
-    ubVar = 1762672.814619 ;
-    lbVar = 1778191.104270 ;
+    mean = 1.333713 ;
+    median = 1.189839 ;
+    variance = 0.215267 ;
+    ubMean = 1.335047 ;
+    lbMean = 1.332379 ;
+    ubVar = 0.214327 ;
+    lbVar = 0.216214 ;
+Theoretical Result of Pareto4-1:
+    mean = 1.333333 ;
+    median = 1.189207 ;
+    variance = 0.222222 ;
 Perform Chi-Square Test:
     alpha = 0.050000 ;
-    chiSquare = 361211360.684047 ;
+    chiSquare = 557574.231846 ;
     pValue = 0.000000 ;
     chiQuareCritical = 54.572228 ;
     Reject H0.
+Perform Sample-StdSample Kolmogorov-Smirnov Test:
+    Reject the null hypothesis at the alpha = 0.05 significance level.
+    pValue = 0.000000 ;
+--------------------------------------------------------------------------------
 ```
