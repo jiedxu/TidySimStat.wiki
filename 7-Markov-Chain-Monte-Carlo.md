@@ -1,9 +1,12 @@
 
+## 1,  Independent Random Walk
 
+There are two kinds of random walk. The one used in RW-MH algorithm is independent of current state, while the other one the random walk always from the current state, which is used in simulated annealing.
 
-## 1,  Exercise 6: Random Walk Metropolis-Hastings (RW-MH) Simulation of the Queue Problem
+---
+## 2,  Exercise 6: Random Walk Metropolis-Hastings (RW-MH) Simulation of the Queue Problem
 
-### 1.1,  1-D RW-MH Result
+### 2.1,  1-D RW-MH Result
 
 ![RW-MH 1-D](https://github.com/edxu96/StochasticSim/blob/master/results/6/1.png)
 
@@ -16,7 +19,7 @@ Perform Chi-Square Test:
     Accept H0.
 ```
 
-### 1.2,  Result of Simulation with Two State Variables
+### 2.2,  Result of Simulation with Two State Variables
 
 The red points shows the theoretical result. It can be seen than the result using ordinary Metropolis-Hastings is not very satisfying, while we can get very good result by using Gibbs Sampler.
 
@@ -42,7 +45,7 @@ Perform Chi-Square Test:
     Reject H0.
 ```
 
-### 1.3,  Result of Simulation with Two State Variables using Gibbs Sampler
+### 2.3,  Result of Simulation with Two State Variables using Gibbs Sampler
 
 ![Random Walk Gibbs Sampler 2-D](https://github.com/edxu96/StochasticSim/blob/master/results/6/3.png)
 
@@ -62,13 +65,13 @@ Perform Chi-Square Test:
 |  3  |  2  |  Gibbs Sampler  | 1000000 | 71.384375  |  84.820645 (0.05)   | false  |
 |  4  |  2  | Coordinate-Wise | 1000000 | 239.480581 |  84.820645 (0.05)   |  true  |
 
-### 1.2,  Array the 2-D Irregular Sample Space for 8-Direction Random Walk
+### 2.2,  Array the 2-D Irregular Sample Space for 8-Direction Random Walk
 
 The algorithm and analysis is shared in [edxu96/RandomWalk2dim.m](https://gist.github.com/edxu96/a506b784d1a8864a188a8aa3ce49cc4d).
 
-## 2,  Exercise 7: Parameters and Results in Simulated Annealing
+## 3,  Exercise 7: Parameters and Results in Simulated Annealing
 
-### 2.1,  Annealing Temperature
+### 3.1,  Annealing Temperature
 
 More control parameters are added in the cooling scheme. `tempMax` is the temperature when `k = 0`, which is also the maximum possible temperature. `coefStretch` and `coefDecay` together control the decaying speed of the temperature, the default values of which are 1 and 0.5.
 
@@ -84,7 +87,7 @@ The differentiation of of `calTemp` is the following equation, which indicates t
 d calTemp(k) / d k = - coefDecay * tempMax * (1 + coefStretch * k)^(- coefDecay - 1)
 ```
 
-### 2.2,  Optimization Result
+### 3.2,  Optimization Result
 
 | series | startPosition | tempMax | nSample | coefDecay | coefStretch | costResult | timeElapse | ratioAccept | fig |
 |:------:|:-------------:|:-------:|:-------:|:---------:|:-----------:|:----------:|:----------:|:-----------:|:---:|
@@ -100,11 +103,12 @@ The time series of the temperatures and objective values from experiment 6 are p
 
 ![Illustration of the Simulation Process](https://github.com/edxu96/StochasticSim/blob/master/images/7/6.png)
 
-## 3,  Questions
+## 4,  Questions
 
 1. when multiple state variables, how to choose the j
+2. which random scheme to choose
 
-## 4,  Notes
+## 5,  Notes
 
 The number of busy lines in a trunk group (Erlang system) is given by a truncated Poisson distribution
 
