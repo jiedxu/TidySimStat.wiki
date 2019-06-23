@@ -87,6 +87,41 @@ The differentiation of of `calTemp` is the following equation, which indicates t
 d calTemp(k) / d k = - coefDecay * tempMax * (1 + coefStretch * k)^(- coefDecay - 1)
 ```
 
+```
+--------------------------------------------------------------------------------
+Exercise 7: Simulated Annealing
+    Time elapsed = 312.614206 ;
+    costResult = 999.000000.
+    costSave = 3257.000000.
+    ratioAccept = 0.004245.
+    node = 1.
+    node = 13.
+    node = 4.
+    node = 3.
+    node = 18.
+    node = 17.
+    node = 11.
+    node = 7.
+    node = 20.
+    node = 9.
+    node = 14.
+    node = 19.
+    node = 5.
+    node = 8.
+    node = 16.
+    node = 10.
+    node = 15.
+    node = 2.
+    node = 12.
+    node = 6.
+    node = 1.
+--------------------------------------------------------------------------------
+```
+
+```
+[1, 13, 4, 3, 18, 17, 11, 7, 20, 9, 14, 19, 5, 8, 16, 10, 15, 2, 12, 6, 1]
+```
+
 ### 3.2,  Optimization Result
 
 | series | startPosition | tempMax | nSample | coefDecay | coefStretch | costResult | timeElapse | ratioAccept | fig |
