@@ -136,7 +136,7 @@ From the table, we can say that the cooling scheme does affect the result.
 
 The time series of the temperatures and objective values from experiment 6 are plotted in the following graph.
 
-![Illustration of the Simulation Process](https://github.com/edxu96/StochasticSim/blob/master/images/7/6.png)
+![Illustration of the Simulation Process](https://github.com/edxu96/StochasticSim/blob/master/images/7/best.png)
 
 ## 4,  Questions
 
